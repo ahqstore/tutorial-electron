@@ -19,12 +19,7 @@
       "androidUniversal": null,
       "androidOptions": {
         "minSdk": 29,
-        "abi": [
-          "Aarch64",
-          "Armv7",
-          "X86",
-          "X64"
-        ]
+        "abi": ["Aarch64", "Armv7", "X86", "X64"]
       },
       "winAmd64Options": {
         "zip_file_exec": null,
