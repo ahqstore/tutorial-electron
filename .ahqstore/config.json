@@ -11,7 +11,7 @@
       "repo": "tutorial-electron"
     },
     "platform": {
-      "winAmd64Platform": null,
+      "winAmd64Platform": "WindowsZip",
       "winArm64Platform": null,
       "linuxAmd64Platform": null,
       "linuxArm64Platform": null,
@@ -22,7 +22,7 @@
         "abi": ["Aarch64", "Armv7", "X86", "X64"]
       },
       "winAmd64Options": {
-        "zip_file_exec": null,
+        "zip_file_exec": "My Cool Application.exe",
         "exe_installer_args": [],
         "scope": null
       },
@@ -34,9 +34,9 @@
     },
     "finder": {
       "windowsAmd64Finder": {
-        "startsWith": "This-is",
-        "contains": "an",
-        "endsWith": ".example"
+        "startsWith": "My.Cool.Application",
+        "contains": "Windows",
+        "endsWith": "-x64.zip"
       },
       "windowsArm64Finder": null,
       "linuxAmd64Finder": null,
