@@ -1,0 +1,56 @@
+{
+  "$schema": "./spec.schema.json",
+  "0iUdtpFh2LIWsRKpl9EeSbYff6RDnIu0Tyo207sv": {
+    "appId": "0iUdtpFh2LIWsRKpl9EeSbYff6RDnIu0Tyo207sv",
+    "appShortcutName": "My Application",
+    "appDisplayName": "My Application - Dive into how to publish apps",
+    "authorId": "df967833eecb0bc1d79270f3f5c7aad807242d8ab398276b567a7bb21b83d471",
+    "description": "",
+    "repo": {
+      "author": "ahqstore",
+      "repo": "tutorial-electron"
+    },
+    "platform": {
+      "winAmd64Platform": null,
+      "winArm64Platform": null,
+      "linuxAmd64Platform": null,
+      "linuxArm64Platform": null,
+      "linuxArm32Platform": null,
+      "androidUniversal": null,
+      "androidOptions": {
+        "minSdk": 29,
+        "abi": [
+          "Aarch64",
+          "Armv7",
+          "X86",
+          "X64"
+        ]
+      },
+      "winAmd64Options": {
+        "zip_file_exec": null,
+        "exe_installer_args": [],
+        "scope": null
+      },
+      "winArm64Options": {
+        "zip_file_exec": null,
+        "exe_installer_args": [],
+        "scope": null
+      }
+    },
+    "finder": {
+      "windowsAmd64Finder": {
+        "startsWith": "This-is",
+        "contains": "an",
+        "endsWith": ".example"
+      },
+      "windowsArm64Finder": null,
+      "linuxAmd64Finder": null,
+      "linuxArm64Finder": null,
+      "linuxArm32Finder": null,
+      "androidUniversalFinder": null
+    },
+    "site": null,
+    "redistributed": null,
+    "license_or_tos": null
+  }
+}
